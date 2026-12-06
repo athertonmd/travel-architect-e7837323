@@ -8,7 +8,7 @@ import { TripSaveButton } from "@/components/trip/TripSaveButton";
 import { ResizablePanelGroup, ResizablePanel, ResizableHandle } from "@/components/ui/resizable";
 import { SegmentDetails } from "@/components/trip/SegmentDetails";
 import { useNodeManagement } from "@/hooks/useNodeManagement";
-import { Navigate } from 'react-router-dom';
+import { Navigate } from 'react-router';
 import { supabase } from "@/integrations/supabase/client";
 import { useEffect, useState as useReactState } from "react";
 import { Session } from '@supabase/supabase-js';

@@ -1,4 +1,4 @@
-import { NavLink } from "react-router-dom";
+import { NavLink } from "react-router";
 import { useLogout } from "@/hooks/useLogout";
 import { Sidebar, SidebarFooter, SidebarHeader, SidebarContent } from "@/components/ui/sidebar";
 import { Archive, Bell, ChevronDown, ChevronRight, FileText, Hotel, Layout, LogOut, Plus, Settings, Users } from "lucide-react";
