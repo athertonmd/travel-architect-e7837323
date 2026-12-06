@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import { TripToolbar } from "@/components/trip/TripToolbar";
 import { TripContent } from "@/components/trip/TripContent";
 import { useNodeManagement } from "@/hooks/useNodeManagement";

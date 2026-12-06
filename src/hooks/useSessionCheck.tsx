@@ -1,7 +1,7 @@
 import { useCallback, useRef } from 'react';
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
-import { NavigateFunction } from 'react-router-dom';
+import { NavigateFunction } from 'react-router';
 
 const MAX_RETRIES = 3;
 const RETRY_DELAY = 1000;

@@ -6,7 +6,7 @@ import { useState, useEffect } from "react";
 import { Dialog } from "@/components/ui/dialog";
 import { HotelsTable } from "@/components/hotels/HotelsTable";
 import { HotelSearch } from "@/components/hotels/HotelSearch";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { supabase } from "@/integrations/supabase/client";
 import { HotelHeader } from "@/components/hotels/HotelHeader";
 import { HotelDialog } from "@/components/hotels/HotelDialog";

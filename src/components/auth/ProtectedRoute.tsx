@@ -1,5 +1,5 @@
 
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useRef, useEffect } from 'react';
 import { ProtectedContent } from './ProtectedContent';
 import { supabase } from '@/integrations/supabase/client';

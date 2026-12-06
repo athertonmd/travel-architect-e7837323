@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Node } from "@xyflow/react";
 import { SegmentNodeData } from "@/types/segment";
 import { toast } from "sonner";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 
 interface UpdateTripParams {
   tripId: string;
